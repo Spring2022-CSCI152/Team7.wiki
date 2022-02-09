@@ -12,9 +12,8 @@ This web application is for anyone to share their memories through different typ
   
 <i> <b> 1.3 Definitions </b> </i>  
 <p>User - Someone that can upload images and text as post. Also, user can categorize the posts into album. </p>
-<p> Term - </p>
-<p> Term -  </p>
-<p> Term - </p>
+<p> Album - A file to put all posts that have similar contents </p>
+
 
 <i> <b> 1.4 Story Cards </b> </i>
 <p> <b> <i> [Story Card 1] </i> - Account Registration </b> </p>
