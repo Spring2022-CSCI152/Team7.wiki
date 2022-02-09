@@ -17,7 +17,7 @@ This web application is for anyone to share their memories through different typ
 <p> Term - </p>
 
 <i> <b> 1.4 Story Cards </b> </i>
-<p> <i> Story Card 1 </i> - Account Registration </p>
+<p> <b> <i> [Story Card 1] </i> - Account Registration </b> </p>
 <p> <i> Description </i> - User creates account either with email and password or can create one with a google account with google authentication through a login form. </p> 
 <p> <i> Test Cases: </i> </p> 
 <p> 1. Unique ID for each user </p>
@@ -30,6 +30,39 @@ This web application is for anyone to share their memories through different typ
 <p> 8. Show error messages for above cases </p> 
 <p> <i> Notes: </i> User info or Google info are being stored in MongoDB </p>  
 <p> 
+
+<p> <b> <i> [Story Card 2] </i> - Edit Post </b> </p>
+<p> <i> Description </i> - User should be able to change the title, description, and tags of the post or delete post </p> 
+<p> <i> Test Cases: </i> </p> 
+<p> 1. Click Edit Post </p>
+<p> 2. Modify the description, or tags, or title </p>
+<p> 3. Click Save </p>
+<p> 4. Refresh the page </p> 
+<p> 5. See updated description or tags or title on the post </p> 
+<p> 6. Delete the post should delete the post from database </p>  
+<p> <i> Notes: </i> Depends on the Create Post function </p>  
+
+<p> <b> <i> [Story Card 3] </i> - Create Post </b> </p>
+<p> <i> Description </i> - User should be able to click a button to add a post. This post could be uploaded as a plain text, image with text, or just a plain image. When making the posts the user could add tags. Once the post is listed they should have a distinct time stamp. </p> 
+<p> <i> Test Cases: </i> </p> 
+<p> 1. Upload images (png, jpeg, etc) </p>
+<p> 2. Give error if image posted unsuccessfully </p>
+<p> 3. Upload plain text and plain text with image </p> 
+<p> 4. Once upload the posts should be in the correct file that was selected to go in </p> 
+<p> <i> Notes: </i> The function depends on if there is a file created to be posted in. The size of each posts should be fixed based on the types of format (Images or text entry) </p>  
+
+<p> <b> <i> [Story Card 4] </i> - Files / Album </b> </p>
+<p> <i> Description </i> - Before users post the images, they need to choose which file / album to put the images or create a new file / album. Users can sort the images based on the timestamp or the title of the post. These files / album could be set to private or public for privacy. </p> 
+<p> <i> Test Cases: </i> </p> 
+<p> 1. Create file/album </p>
+<p> 2. Remove files/album </p>
+<p> 3. Able to store the images </p> 
+<p> 4. Sort the images by timestamps </p>
+<p> 5. Sort the images by title </p>
+<p> 6. Test if other profiles could see files if they are private </p>  
+<p> <i> Notes: </i>  </p>  
+<p> 
+
 <hr> <h2> <strong> 2. Description </strong> </h2>
 
 <i> <b> 2.1 Components </b> </i> 
