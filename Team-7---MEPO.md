@@ -1,0 +1,229 @@
+<h1> Rumii : FS-CSCI152-SP22-Team 7 </h1> <hr>
+<h2> <strong> 1. Introduction </strong> </h2> 
+
+<i> <b> 1.1 Purpose </b> </i>
+<p> 
+Mepo is a web based application that allows users to upload images or texts as posts. Then, user can categorize posts with similar contents into an album. For example, if user posted pictures and text quotes from high school, user can put all of them into an album that named High School to organize them better. The purpose of this project is to create a more personalized and organized social media platform that combine the key elements of Instagram, Twitter, Pinterest. The name Mepo is inspired by Memory Repository which allow user to put any sort of posts into a repository/album that has similar contents.  
+</p>
+  
+<i> <b> 1.2 Scope </b> </i>
+<p>
+This web application is for anyone to share their memories through different types of posts and organize them in the way they like. Different types of image formats and text entries can be uploaded to the web application as posts. Users would have to create an account to access all functionalities including uploading images, text entry and even view other users' profile. The user would be prompted to an account creation page at first, the format of emails and password must be validated and unique in the database. For each posts the users can input the title, description and also tags. </p>
+  
+<i> <b> 1.3 Definitions </b> </i>  
+<p>User - Someone that can upload images and text as post. Also, user can categorize the posts into album. </p>
+<p> Term - </p>
+<p> Term -  </p>
+<p> Term - </p>
+
+<i> <b> 1.4 Story Cards </b> </i>
+<p> <i> Story Card 1 </i> - Account Registration </p>
+<p> <i> Description </i> - User creates account either with email and password or can create one with a google account with google authentication through a login form. </p> 
+<p> <i> Test Cases: </i> </p> 
+<p> 1. Unique ID for each user </p>
+<p> 2. Valid Password </p>
+<p> 3. Valid Email  
+<p> 4. Register with Google Page </p> 
+<p> 5. Try to register user email only </p> 
+<p> 6. Try to register with password only </p> 
+<p> 7. Try to register with duplicate email and password </p> 
+<p> 8. Show error messages for above cases </p> 
+<p> <i> Notes: </i> User info or Google info are being stored in MongoDB </p>  
+<p> 
+<hr> <h2> <strong> 2. Description </strong> </h2>
+
+<i> <b> 2.1 Components </b> </i> 
+<p>
+-
+</p>
+
+<i> <b> 2.2 The Client </b> </i>  
+<p>
+- 
+</p>
+
+<i> <b>  2.3 The Database </b> </i>  
+<p>
+-
+</p>
+
+<hr> <h2> <strong> 3. Requirements </strong> </h2>
+
+<b> <i> 3.1 UI Requirements </i> </b>  
+<p> UI Requirements:  </p>
+ 
+<p><b> ID: UIR1 Login </b> 
+
+* <p> <i>Description</i>: - <small> </p>
+
+* <p><i>Rationale</i>: - </p>
+
+* <p><i>Dependency</i>: N/A </p>
+
+</p>
+
+<p><b>ID: UIR2 - </b>
+
+* <p><i>Description</i>: - </p>
+
+* <p><i>Rationale</i>:  - </p>
+
+* <p><i>Dependency</i>: - </p>
+
+</p>
+
+<p><b>ID: UIR3 Homepage</b>
+
+* <p><i>Description</i>: - </p>
+
+* <p><i>Rationale</i>: - </p>
+
+* <p><i>Dependancy</i>: UIR1,UIR2 </p>
+
+</p>	
+
+	
+<p><b>ID: UIR4 Profile Page</b>
+
+* <p><i>Description</i>: - </p>
+
+* <p><i>Rationale</i>: - </p>
+
+* <p><i>Dependency</i>: UIR3</p>
+
+
+</p>
+
+<p><b>ID: UIR5 - </b>
+
+* <p><i>Description</i>: - </p>
+
+* <p><i>Rationale</i>: - </p>
+
+* <p><i>Dependancy</i>: - </p>
+
+</p>	
+
+<p><b>ID: UIR6 - </b>
+
+* <p><i>Description</i>: - </p>
+
+* <p><i>Rationale</i>: -  </p>
+
+* <p><i>Dependancy</i>: UIR3 </p>
+
+</p>	
+
+<p><b>ID: UIR7 - </b>
+
+* <p><i>Description</i>: - </p>
+
+* <p><i>Rationale</i>: - </p>
+
+* <p><i>Dependancy</i>: UIR3 </p>
+
+</p>	
+
+<p><b>ID: UIR8 - </b>
+
+* <p><i>Description</i>: - </p>
+
+* <p><i>Rationale</i>: - </p>
+
+* <p><i>Dependancy</i>: UIR3 </p>
+
+</p>	
+
+<i> <b> 3.2 Functional Requirements </b> </i>
+
+<p><b> ID: FR1 </b></p>
+ 
+<b> User Database </b>  
+* <i> Description </i>: -
+* <p><i> Dependencies</i>: - </p>
+
+
+ <p> <b> ID: FR2 </b> </p> 
+<b> Image Database </b>
+
+* <i> Description </i>: 
+
+* <i>Dependencies </i>:   
+
+
+<p><b> ID: FR3 </b></p>
+<b> Text Database </b> 
+
+* <i> Description </i>: 
+* <i> Dependencies</i>: 
+
+
+<p><b> ID: FR4 </b></p>
+<b> Name </b> 
+
+* <i> Description </i>: -
+
+* <i> Dependencies </i>: 
+
+
+<p><b> ID: FR5 </b></p>
+<b> Name </b> 
+
+* <i> Description </i> : - 
+
+* <i> Dependencies </i>: 
+
+
+<p><b> ID: FR6 </b></p>
+<b> Name </b> 
+
+* <i> Description </i>: 
+
+* <i> Dependencies</i>: 
+
+
+<p><b> ID: FR7 </b></p>
+<b> Name </b> 
+
+* <i> Description </i>: - 
+
+* <i>Dependencies</i>: -
+
+ <p><b> ID: FR8 </b></p>
+<b> Name </b> 
+
+* <i>Description</i>: - 
+
+* <i>Dependencies</i>: -
+
+
+<p><b> ID: FR9 </b></p>
+<b> Name  </b> 
+
+* <i> Description </i>: -
+
+* <i> Dependencies </i>: -
+
+<i> <b> 3.3 Non-Functional Requirements </b> </i>
+
+<p><b> ID: NFR1 </b></p> 
+<b> Responsive Web Design </b>
+
+* <i> Description </i>: The layout of a web page should be different and compact when the size of windows has increased or decreased. 
+
+* <i> Rationale </i>: The size of windows would be resized, so responsiveness of the web page should be carefully designed to show all necessary functions and information of the web page regardless of the size of windows. 
+
+<p><b> ID: NFR2 </b></p> 
+<b> Account Security </b> 
+
+* <i> Description </i>: Passwords and accounts must be validated through Google API, the format of emails should also be checked and verified
+
+* <i> Rationale </i>: If the security check is not valid, functions of the web application cannot be accessed 
+
+<p><b> ID: NFR 3 </b></p> 
+<b> Network/Database connectivity </b> 
+
+* <i> Description </i>: Creating a pipeline/route that connects the UI to the database.
+
+* <i> Rationale </i>:  If there is no efficient connection between the two there is no way to store user data as well as be able to process the backend code from the UI.
+
