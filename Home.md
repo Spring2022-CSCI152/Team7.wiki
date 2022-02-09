@@ -30,7 +30,7 @@ This web application is for anyone to share their memories through different typ
 <p> 8. Show error messages for above cases </p> 
 <p> <i> Notes: </i> User info or Google info are being stored in MongoDB </p>  
 <p> 
-
+<br> </br>
 <p> <b> <i> [Story Card 2] </i> - Edit Post </b> </p>
 <p> <i> Description </i> - User should be able to change the title, description, and tags of the post or delete post </p> 
 <p> <i> Test Cases: </i> </p> 
@@ -41,7 +41,7 @@ This web application is for anyone to share their memories through different typ
 <p> 5. See updated description or tags or title on the post </p> 
 <p> 6. Delete the post should delete the post from database </p>  
 <p> <i> Notes: </i> Depends on the Create Post function </p>  
-
+<br> </br>
 <p> <b> <i> [Story Card 3] </i> - Create Post </b> </p>
 <p> <i> Description </i> - User should be able to click a button to add a post. This post could be uploaded as a plain text, image with text, or just a plain image. When making the posts the user could add tags. Once the post is listed they should have a distinct time stamp. </p> 
 <p> <i> Test Cases: </i> </p> 
@@ -50,7 +50,7 @@ This web application is for anyone to share their memories through different typ
 <p> 3. Upload plain text and plain text with image </p> 
 <p> 4. Once upload the posts should be in the correct file that was selected to go in </p> 
 <p> <i> Notes: </i> The function depends on if there is a file created to be posted in. The size of each posts should be fixed based on the types of format (Images or text entry) </p>  
-
+<br> </br>
 <p> <b> <i> [Story Card 4] </i> - Files / Album </b> </p>
 <p> <i> Description </i> - Before users post the images, they need to choose which file / album to put the images or create a new file / album. Users can sort the images based on the timestamp or the title of the post. These files / album could be set to private or public for privacy. </p> 
 <p> <i> Test Cases: </i> </p> 
@@ -61,7 +61,59 @@ This web application is for anyone to share their memories through different typ
 <p> 5. Sort the images by title </p>
 <p> 6. Test if other profiles could see files if they are private </p>  
 <p> <i> Notes: </i>  </p>  
+<br> </br>
+<p> <b> <i> [Story Card 5] </i> - Comments </b> </p>
+<p> <i> Description </i> - Users able to leave comments on the posts. After users post their comments, they can edit the comments </p> 
+<p> <i> Test Cases: </i> </p> 
+<p> 1. Post comments </p>
+<p> 2. Display username in each comment </p>
+<p> 3. Edit the comment </p> 
+<p> 4. Comments can not exceed a certain limit </p>  
+<p> <i> Notes: </i>  </p>  
+<br> </br>
+<p> <b> <i> [Story Card 6] </i> - Login / Google Authentication </b> </p>
+<p> <i> Description </i> - Users have a choice of logging into an account using their own email address and password or by using Google authentication. </p> 
+<p> <i> Test Cases: </i> </p> 
+<p> 1. Correctness of email format </p>
+<p> 2. Checking the existence of account </p>
+<p> 3. Using the correct password for each distinct email account </p> 
+<p> 4. Reload the page each time wrong credentials are entered </p>
+<p> 5. User profile must be loaded up to date each time </p>  
+<p> <i> Notes: </i>  </p>  
+<br> </br>
+<p> <b> <i> [Story Card 7] </i> - Tags </b> </p>
+<p> <i> Description </i> - Users can tag their locations or use a prefix like "#" add the tags to their post. This can allow other users to search the posts with the same tags </p> 
+<p> <i> Test Cases: </i> </p> 
+<p> 1. Set a prefix for the tags </p>
+<p> 2. Location choice is per the author's preference </p> 
+<p> <i> Notes: </i>  </p>  
+<br> </br>
+<p> <b> <i> [Story Card 8] </i> - Like mechanism </b> </p>
+<p> <i> Description </i> - Users will be able to like posts and the counter of these likes will be stored dynamically </p> 
+<p> <i> Test Cases: </i> </p> 
+<p> 1. Like counter = 0 for new posts </p>
+<p> 2. Counter increases by one with each click </p>
+<p> 3. Only users with an account can like posts </p> 
+<p> <i> Notes: </i> Like mechanism can be triggered by double tapping the post </p>  
+<br> </br>
+<p> <b> <i> [Story Card 9] </i> - Timestamp </b> </p>
+<p> <i> Description </i> - Users will be able to see when a post was created as when a post is created a timestamp will be displayed. </p> 
+<p> <i> Test Cases: </i> </p> 
+<p> 1. Each post timestamp should be unique to each post </p>
+<p> 2. Timestamp is date specific </p>
+<p> 3. Ensure correct date is displayed </p>   
+<p> <i> Notes: </i> Timestamps help with sorting by chronological order </p>  
+<br> </br>
+<p> <b> <i> [Story Card 10] </i> - Upload Image </b> </p>
+<p> <i> Description </i> - Users will have ability to upload images to create a post </p> 
+<p> <i> Test Cases: </i> </p> 
+<p> 1. Upload image </p>
+<p> 2. Unsuccessful image upload </p>
+<p> 3. Accept different image formats </p>  
+<p> <i> Notes: </i>  </p>  
+<br> </br>
 <p> 
+
 
 <hr> <h2> <strong> 2. Description </strong> </h2>
 
