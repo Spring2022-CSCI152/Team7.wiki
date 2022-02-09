@@ -1,4 +1,4 @@
-<h1> Rumii : FS-CSCI152-SP22-Team 7 </h1> <hr>
+<h1> Mepo : FS-CSCI152-SP22-Team 7 </h1> <hr>
 <h2> <strong> 1. Introduction </strong> </h2> 
 
 <i> <b> 1.1 Purpose </b> </i>
