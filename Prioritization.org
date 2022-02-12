@@ -1,0 +1,13 @@
+|Week|On-going|End • 结束|
+|1/18|Project proposal| DID IT |
+|1/24|Decide on MERN stack or another feasible framework | Will use Flutter & Firebase |
+|2/1|Work on WIKI page (Intro, desc, Func. Req / Non-Func. Req)| Completed 20% |
+|2/8| Dart Programming language learning period | Coming soon... |
+|~|| |
+|~|| |
+|~|||
+|~|||
+|~|||
+|~|||
+|~|||
+|~|| |
