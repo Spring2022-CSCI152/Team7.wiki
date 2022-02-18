@@ -269,31 +269,31 @@ The database will be made with MongoDB that contains image, text entry. In addit
 <p><b> ID: FR7 </b></p>
 <b> Edit Posts </b> 
 
-* <i> Description </i>: 
+* <i> Description </i>: User can edit the posts after they created one. There are multiple functions for edit posts including modifying the title, or description, or tags of the posts. Or even deleting the post. 
 
-* <i>Dependencies</i>: -
+* <i>Dependencies</i>: FR5
 
  <p><b> ID: FR8 </b></p>
 <b> Tags </b> 
 
-* <i>Description</i>: - 
+* <i>Description</i>: User can include multiple tags on the post that are related to the post.  
 
-* <i>Dependencies</i>: -
+* <i>Dependencies</i>: FR5
 
 
 <p><b> ID: FR9 </b></p>
 <b> Comments  </b> 
 
-* <i> Description </i>: -
+* <i> Description </i>: User can comment on posts of other users. Comment will be displayed to the public. 
 
-* <i> Dependencies </i>: -
+* <i> Dependencies </i>: FR5
 
 <p><b> ID: FR10 </b></p>
 <b> Like Counter  </b> 
 
-* <i> Description </i>: -
+* <i> Description </i>: Each post has a like counter that count the number of likes each post have. Total number of likes will be displayed publicly on the web application.  
 
-* <i> Dependencies </i>: -
+* <i> Dependencies </i>: FR5
 
 <i> <b> 3.3 Non-Functional Requirements </b> </i>
 
