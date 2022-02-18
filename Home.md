@@ -222,59 +222,59 @@ The database will be made with MongoDB that contains image, text entry. In addit
 
 <p><b> ID: FR1 </b></p>
  
-<b> User Database </b>  
-* <i> Description </i>: -
-* <p><i> Dependencies</i>: - </p>
+<b> Upload Image </b>  
+* <i> Description </i>: User will be able to upload image as post on this platform. Images uploaded will be stored in our database
+* <p><i> Dependencies</i>: FR5 </p>
 
 
  <p> <b> ID: FR2 </b> </p> 
-<b> Image Database </b>
+<b> Google Authentication </b>
 
-* <i> Description </i>: 
+* <i> Description </i>: User can register / login to this web application through a Google account. Google account authentication will be embedded in the web application
 
-* <i>Dependencies </i>:   
+* <i>Dependencies </i>: FR3  
 
 
 <p><b> ID: FR3 </b></p>
-<b> Text Database </b> 
+<b> Registration </b> 
 
-* <i> Description </i>: 
-* <i> Dependencies</i>: 
+* <i> Description </i>: We will have two registration methods, first one is Google account authentication, second one is create an account with the web application which user email, password will be stored in our database. 
+* <i> Dependencies</i>: N/A
 
 
 <p><b> ID: FR4 </b></p>
-<b> Name </b> 
+<b> Create File </b> 
 
-* <i> Description </i>: -
+* <i> Description </i>: User can create a file and place multiple posts to categorize posts that have related topic 
 
-* <i> Dependencies </i>: 
+* <i> Dependencies </i>: N/A
 
 
 <p><b> ID: FR5 </b></p>
-<b> Name </b> 
+<b> Create Posts </b> 
 
-* <i> Description </i> : - 
+* <i> Description </i> : User can create post on this web application to share with other people or just set to private which other people will not be able to access it. Posts can be in multiple formats including image and text entry.  
 
-* <i> Dependencies </i>: 
+* <i> Dependencies </i>: N/A
 
 
 <p><b> ID: FR6 </b></p>
-<b> Name </b> 
+<b> Timestamp </b> 
 
-* <i> Description </i>: 
+* <i> Description </i>: Each post uploaded on the web application will have unique time stamp that record the time and date each post is uploaded. User will be able to sort the posts by timestamp (Newest to Oldest / Oldest to Newest) 
 
-* <i> Dependencies</i>: 
+* <i> Dependencies</i>: FR5
 
 
 <p><b> ID: FR7 </b></p>
-<b> Name </b> 
+<b> Edit Posts </b> 
 
-* <i> Description </i>: - 
+* <i> Description </i>: 
 
 * <i>Dependencies</i>: -
 
  <p><b> ID: FR8 </b></p>
-<b> Name </b> 
+<b> Tags </b> 
 
 * <i>Description</i>: - 
 
@@ -282,7 +282,14 @@ The database will be made with MongoDB that contains image, text entry. In addit
 
 
 <p><b> ID: FR9 </b></p>
-<b> Name  </b> 
+<b> Comments  </b> 
+
+* <i> Description </i>: -
+
+* <i> Dependencies </i>: -
+
+<p><b> ID: FR10 </b></p>
+<b> Like Counter  </b> 
 
 * <i> Description </i>: -
 
