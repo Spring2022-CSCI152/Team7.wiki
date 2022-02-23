@@ -134,37 +134,41 @@ The database will be made with MongoDB that contains image, text entry. In addit
 <hr> <h2> <strong> 3. Requirements </strong> </h2>
 
 <b> <i> 3.1 UI Requirements </i> </b>  
-<p> UI Requirements:  </p>
+<p> UI Requirements: Login, Sign Up, Home Page, Create Albums, Create Posts(images and blogs), Like Posts, Comment, Tag, User Profile </p>
  
-<p><b> ID: UIR1 Login </b> 
+<p><b> ID: UIR1 Login/Landing Page </b> 
 
-* <p> <i>Description</i>: - <small> </p>
+* <p> <i>Description</i>: - <small> Here The user is prompted with a sign-up page where they can submit login information such as name, email, and passcode. User could also login using Google login. This user data will be stored in the database.</p>
 
-* <p><i>Rationale</i>: - </p>
+* <p><i>Rationale</i>: - Registers the user to use the services and features Mepo provides </p>
 
 * <p><i>Dependency</i>: N/A </p>
 
+![](https://cdn.discordapp.com/attachments/940777797444595803/945908046222229524/Screen_Shot_2022-02-22_at_9.00.47_PM.png)
 </p>
 
-<p><b>ID: UIR2 - </b>
+<p><b>ID: UIR2 Sign Up </b>
 
-* <p><i>Description</i>: - </p>
+* <p><i>Description</i>: - This page asks for the users Username, Email, password, and small bio to create and start their profile. Once the user signs up for Mepo then they have a saved account that allows them to login and use Mepo's services and features. </p>
 
-* <p><i>Rationale</i>:  - </p>
+* <p><i>Rationale</i>: - To create a Mepo user that could login and keep their information.</p>
 
-* <p><i>Dependency</i>: - </p>
+* <p><i>Dependancy</i>: UIR1 </p>
 
-</p>
-
-<p><b>ID: UIR3 Homepage</b>
-
-* <p><i>Description</i>: - </p>
-
-* <p><i>Rationale</i>: - </p>
-
-* <p><i>Dependancy</i>: UIR1,UIR2 </p>
-
+![](https://cdn.discordapp.com/attachments/940777797444595803/945911948850106388/Screen_Shot_2022-02-22_at_9.16.15_PM.png)
 </p>	
+
+<p><b>ID: UIR3 Home Page</b>
+
+* <p><i>Description</i>: - This is the main page that displays posts that are created. Users are able to interact with this page to view, like, and comment on other users posts. The user is also able to go on their profile page from here.</p>
+
+* <p><i>Rationale</i>:  - To view other users posts and interact with the posts and reach other functionalities of Mepo. </p>
+
+* <p><i>Dependency</i>: - UIR1, UIR2 </p>
+
+![](https://cdn.discordapp.com/attachments/940777797444595803/945844599421812766/Screen_Shot_2022-02-22_at_4.48.40_PM.png)
+
+</p>
 
 	
 <p><b>ID: UIR4 Profile Page</b>
