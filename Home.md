@@ -134,9 +134,9 @@ The database will be made with MongoDB that contains image, text entry. In addit
 <hr> <h2> <strong> 3. Requirements </strong> </h2>
 
 <b> <i> 3.1 UI Requirements </i> </b>  
-<p> UI Requirements: Login, Sign Up, Home Page, Create Albums, Create Posts(images and blogs), Like Posts, Comment, Tag, User Profile </p>
+<p> UI Requirements: Login, Sign Up, Home Page, Mepo Profile/Create Mepos, Posts Page, Create Albums, Create Posts(images and blogs), Like Posts, Comment, Tag </p>
  
-<p><b> ID: UIR1 Login/Landing Page </b> 
+<p><b> ID: UIR1 - Login/Landing Page </b> 
 
 * <p> <i>Description</i>: - <small> Here The user is prompted with a sign-up page where they can submit login information such as name, email, and passcode. User could also login using Google login. This user data will be stored in the database.</p>
 
@@ -147,7 +147,7 @@ The database will be made with MongoDB that contains image, text entry. In addit
 ![](https://cdn.discordapp.com/attachments/940777797444595803/945908046222229524/Screen_Shot_2022-02-22_at_9.00.47_PM.png)
 </p>
 
-<p><b>ID: UIR2 Sign Up </b>
+<p><b>ID: UIR2 - Sign Up </b>
 
 * <p><i>Description</i>: - This page asks for the users Username, Email, password, and small bio to create and start their profile. Once the user signs up for Mepo then they have a saved account that allows them to login and use Mepo's services and features. </p>
 
@@ -158,7 +158,7 @@ The database will be made with MongoDB that contains image, text entry. In addit
 ![](https://cdn.discordapp.com/attachments/940777797444595803/945911948850106388/Screen_Shot_2022-02-22_at_9.16.15_PM.png)
 </p>	
 
-<p><b>ID: UIR3 Home Page</b>
+<p><b>ID: UIR3 - Home Page</b>
 
 * <p><i>Description</i>: - This is the main page that displays posts that are created. Users are able to interact with this page to view, like, and comment on other users posts. The user is also able to go on their profile page from here.</p>
 
@@ -170,57 +170,50 @@ The database will be made with MongoDB that contains image, text entry. In addit
 
 </p>
 
-	
-<p><b>ID: UIR4 Profile Page</b>
+<p><b>ID: UIR4 - Mepo Profile/Create Mepos</b>
 
-* <p><i>Description</i>: - </p>
+* <p><i>Description</i>: - User profiles shows users individual files/repos to give them an opportunity to view them as well as gives the user an option to create another one. The user could also navigate back to the home page to view their feed. </p>
 
-* <p><i>Rationale</i>: - </p>
+* <p><i>Rationale</i>: - To view the contents of user repos and give user a chance to create more.</p>
 
 * <p><i>Dependency</i>: UIR3</p>
 
-
+![](https://cdn.discordapp.com/attachments/940777797444595803/945919273484845106/Screen_Shot_2022-02-22_at_9.45.24_PM.png)
 </p>
 
-<p><b>ID: UIR5 - </b>
+<p><b>ID: UIR5 - Posts Page</b>
 
-* <p><i>Description</i>: - </p>
+* <p><i>Description</i>: - Once the user clicks on the specific file/repo the user can then view the corresponding content that belongs within it. The user has an option to click and edit the post or add another post to the file. User can go home or back to profile page from here. </p>
 
-* <p><i>Rationale</i>: - </p>
+* <p><i>Rationale</i>: -  To view users posts, edit posts, or create post.</p>
 
-* <p><i>Dependancy</i>: - </p>
+* <p><i>Dependancy</i>: UIR4 </p>
 
+![](https://cdn.discordapp.com/attachments/940777797444595803/945934260722864198/Screen_Shot_2022-02-22_at_10.44.56_PM.png)
 </p>	
 
-<p><b>ID: UIR6 - </b>
+<p><b>ID: UIR6 - Create Post</b>
 
-* <p><i>Description</i>: - </p>
+* <p><i>Description</i>: - Page is accessible from the posts page. Here the title of the file is displayed. The user can include a title for the post, a description, tags, and to upload an optional picture. The profile page and home page is accessible from here.</p>
 
-* <p><i>Rationale</i>: -  </p>
+* <p><i>Rationale</i>: - To create a new post by filling out certain fields and posting it under the specified file.</p>
 
-* <p><i>Dependancy</i>: UIR3 </p>
+* <p><i>Dependancy</i>: - UIR4, UIR5 </p>
 
+![](https://cdn.discordapp.com/attachments/940777797444595803/945928026418479104/Screen_Shot_2022-02-22_at_10.20.11_PM.png)
 </p>	
 
-<p><b>ID: UIR7 - </b>
+<p><b>ID: UIR7 - Comments </b>
 
-* <p><i>Description</i>: - </p>
+* <p><i>Description</i>: - Once user clicks the comment button under another users post a text box appears to add your comment. The user then clicks posts to upload the comment under the image. </p>
 
-* <p><i>Rationale</i>: - </p>
+* <p><i>Rationale</i>: - To comment under other users posts to be viewed by other users</p>
 
-* <p><i>Dependancy</i>: UIR3 </p>
+* <p><i>Dependancy</i>: UIR3, UIR4, UIR6 </p>
 
+![](https://cdn.discordapp.com/attachments/940777797444595803/945938932686807060/Screen_Shot_2022-02-22_at_11.03.30_PM.png)
 </p>	
 
-<p><b>ID: UIR8 - </b>
-
-* <p><i>Description</i>: - </p>
-
-* <p><i>Rationale</i>: - </p>
-
-* <p><i>Dependancy</i>: UIR3 </p>
-
-</p>	
 
 <i> <b> 3.2 Functional Requirements </b> </i>
 
