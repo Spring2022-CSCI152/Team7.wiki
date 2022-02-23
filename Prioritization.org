@@ -3,8 +3,8 @@
 |1/24|Decide on MERN stack or another feasible framework | Will use Flutter & Firebase |
 |2/1|Work on WIKI page (Intro, desc, Func. Req / Non-Func. Req)| Completed 20% |
 |2/8| Dart Programming language learning period | All team members have the flutter environment setup |
-|2/14| FireBase Set Up with Auth| |
-|~|| |
+|2/14| FireBase Set Up with Auth| Connected project to firestore & storage |
+|2/23| Milestone presentation prep | loading...|
 |~|||
 |~|||
 |~|||
