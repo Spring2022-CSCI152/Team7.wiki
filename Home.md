@@ -144,7 +144,7 @@ The database will be made with MongoDB that contains image, text entry. In addit
 
 * <p><i>Dependency</i>: N/A </p>
 
-![](https://cdn.discordapp.com/attachments/940777797444595803/945908046222229524/Screen_Shot_2022-02-22_at_9.00.47_PM.png)
+![](https://media.discordapp.net/attachments/940777797444595803/971886002949988362/Wireframe-Login.png?width=1073&height=663)
 </p>
 
 <p><b>ID: UIR2 - Sign Up </b>
@@ -155,7 +155,7 @@ The database will be made with MongoDB that contains image, text entry. In addit
 
 * <p><i>Dependancy</i>: UIR1 </p>
 
-![](https://cdn.discordapp.com/attachments/940777797444595803/945911948850106388/Screen_Shot_2022-02-22_at_9.16.15_PM.png)
+![](https://cdn.discordapp.com/attachments/940777797444595803/971930443110830181/Wireframe-SignUp.png)
 </p>	
 
 <p><b>ID: UIR3 - Home Page</b>
@@ -166,11 +166,11 @@ The database will be made with MongoDB that contains image, text entry. In addit
 
 * <p><i>Dependency</i>: - UIR1, UIR2 </p>
 
-![](https://cdn.discordapp.com/attachments/940777797444595803/945844599421812766/Screen_Shot_2022-02-22_at_4.48.40_PM.png)
+![](https://media.discordapp.net/attachments/940777797444595803/971886002681577503/Wireframe-Feed.png?width=970&height=662)
 
 </p>
 
-<p><b>ID: UIR4 - Mepo Profile/Create Mepos</b>
+<p><b>ID: UIR4 - Mepo Profile Page</b>
 
 * <p><i>Description</i>: - User profiles shows users individual files/repos to give them an opportunity to view them as well as gives the user an option to create another one. The user could also navigate back to the home page to view their feed. </p>
 
@@ -178,10 +178,10 @@ The database will be made with MongoDB that contains image, text entry. In addit
 
 * <p><i>Dependency</i>: UIR3</p>
 
-![](https://cdn.discordapp.com/attachments/940777797444595803/945919273484845106/Screen_Shot_2022-02-22_at_9.45.24_PM.png)
+![](https://media.discordapp.net/attachments/940777797444595803/971886003411378236/Wireframe-Profile.png?width=975&height=662)
 </p>
 
-<p><b>ID: UIR5 - Posts Page</b>
+<p><b>ID: UIR5 - Upload Post Page</b>
 
 * <p><i>Description</i>: - Once the user clicks on the specific file/repo the user can then view the corresponding content that belongs within it. The user has an option to click and edit the post or add another post to the file. User can go home or back to profile page from here. </p>
 
@@ -189,7 +189,7 @@ The database will be made with MongoDB that contains image, text entry. In addit
 
 * <p><i>Dependancy</i>: UIR4 </p>
 
-![](https://cdn.discordapp.com/attachments/940777797444595803/945934260722864198/Screen_Shot_2022-02-22_at_10.44.56_PM.png)
+![](https://cdn.discordapp.com/attachments/940777797444595803/971886004036325426/Wireframe-Upload.png)
 </p>	
 
 <p><b>ID: UIR6 - Create Post</b>
@@ -212,6 +212,28 @@ The database will be made with MongoDB that contains image, text entry. In addit
 * <p><i>Dependancy</i>: UIR3, UIR4, UIR6 </p>
 
 ![](https://cdn.discordapp.com/attachments/940777797444595803/945938932686807060/Screen_Shot_2022-02-22_at_11.03.30_PM.png)
+</p>	
+
+<p><b>ID: UIR8 - Search/Explore page </b>
+
+* <p><i>Description</i>: - Users are allowed to search or explore posts uploaded by other users. Users have the option to follow other users through explore page. </p>
+
+* <p><i>Rationale</i>: - Allow users to explore posts uploaded by other users </p>
+
+* <p><i>Dependancy</i>: UIR3, UIR4 </p>
+
+![](https://cdn.discordapp.com/attachments/940777797444595803/971886003633668236/Wireframe-Search.png)
+</p>	
+
+<p><b>ID: UIR9 - Notification page </b>
+
+* <p><i>Description</i>: - Users get notifications when they have new follower and like or comments on their posts. </p>
+
+* <p><i>Rationale</i>: - Act as notification center for user on different activities </p>
+
+* <p><i>Dependancy</i>: UIR3, UIR4 </p>
+
+![](https://cdn.discordapp.com/attachments/940777797444595803/971886003210027029/Wireframe-Notification.png)
 </p>	
 
 
@@ -315,4 +337,16 @@ The database will be made with MongoDB that contains image, text entry. In addit
 
 * <i> Rationale </i>:  If there is no efficient connection between the two there is no way to store user data as well as be able to process the backend code from the UI.
 
+<hr> <h2> <strong> 4. Diagrams </strong> </h2>
 
+<p> 
+<p>Class diagram</p>
+ 
+![](https://media.discordapp.net/attachments/940777797444595803/971886002186616883/Class_Diagram.png?width=1021&height=663)
+
+<p>Sequence diagram</p> 
+
+![](https://media.discordapp.net/attachments/940777797444595803/971886002421522432/Sequence_Diagram.png?width=645&height=662)
+
+<p> Use Case diagram </p> 
+</p>
