@@ -349,4 +349,6 @@ The database will be made with MongoDB that contains image, text entry. In addit
 ![](https://media.discordapp.net/attachments/940777797444595803/971886002421522432/Sequence_Diagram.png?width=645&height=662)
 
 <p> Use Case diagram </p> 
+
+![](https://cdn.discordapp.com/attachments/940777797444595803/972168465462984744/Use_Case_Diagram.png)
 </p>
