@@ -260,7 +260,7 @@ The database will be made with Firebase that contains image, text entry. In addi
 
 * <i> Description </i>: User creates an account by registering with email address and create the password for the account. The credential will be stored in our database. 
 
-* <i> Dependencies</i>: F2
+* <i> Dependencies</i>: FR2
 
 
 <p><b> ID: FR4 </b></p>
@@ -268,7 +268,7 @@ The database will be made with Firebase that contains image, text entry. In addi
 
 * <i> Description </i>: User can create a file and place multiple posts to categorize posts that have related topic 
 
-* <i> Dependencies </i>: F2
+* <i> Dependencies </i>: FR2
 
 
 <p><b> ID: FR5 </b></p>
@@ -276,7 +276,7 @@ The database will be made with Firebase that contains image, text entry. In addi
 
 * <i> Description </i> : User can create post by uploading image and add description to the post, then post it to shore with other users.
 
-* <i> Dependencies </i>: F2
+* <i> Dependencies </i>: FR2
 
 
 <p><b> ID: FR6 </b></p>
@@ -292,7 +292,7 @@ The database will be made with Firebase that contains image, text entry. In addi
 
 * <i> Description </i>: User can edit the posts after they created one. There are multiple functions for edit posts including modifying the title, or description, or tags of the posts. Or even deleting the post. 
 
-* <i>Dependencies</i>: F2
+* <i>Dependencies</i>: FR2
 
 
  <p><b> ID: FR8 </b></p>
