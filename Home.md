@@ -211,7 +211,7 @@ The database will be made with Firebase that contains image, text entry. In addi
 
 * <p><i>Dependancy</i>: UIR3, UIR4, UIR6 </p>
 
-![](https://cdn.discordapp.com/attachments/940777797444595803/945938932686807060/Screen_Shot_2022-02-22_at_11.03.30_PM.png)
+![](https://media.discordapp.net/attachments/940777797444595803/972693652134563900/unknown.png)
 </p>	
 
 <p><b>ID: UIR8 - Search/Explore page </b>
@@ -243,22 +243,24 @@ The database will be made with Firebase that contains image, text entry. In addi
  
 <b> Upload Image </b>  
 * <i> Description </i>: User will be able to upload image as post on this platform. Images uploaded will be stored in our database
-* <p><i> Dependencies</i>: FR5 </p>
+
+* <i> Dependencies</i>: FR5 
 
 
- <p> <b> ID: FR2 </b> </p> 
-<b> Google Authentication </b>
+<p><b> ID: FR2 </b></p>
+ 
+<b> Firebase </b>  
+* <i> Description </i>: The database that store the all the information including user credential and user uploads.
 
-* <i> Description </i>: User can register / login to this web application through a Google account. Google account authentication will be embedded in the web application
-
-* <i>Dependencies </i>: FR3  
+* <i> Dependencies</i>: N/A 
 
 
 <p><b> ID: FR3 </b></p>
 <b> Registration </b> 
 
-* <i> Description </i>: We will have two registration methods, first one is Google account authentication, second one is create an account with the web application which user email, password will be stored in our database. 
-* <i> Dependencies</i>: N/A
+* <i> Description </i>: User creates an account by registering with email address and create the password for the account. The credential will be stored in our database. 
+
+* <i> Dependencies</i>: F2
 
 
 <p><b> ID: FR4 </b></p>
@@ -266,21 +268,21 @@ The database will be made with Firebase that contains image, text entry. In addi
 
 * <i> Description </i>: User can create a file and place multiple posts to categorize posts that have related topic 
 
-* <i> Dependencies </i>: N/A
+* <i> Dependencies </i>: F2
 
 
 <p><b> ID: FR5 </b></p>
 <b> Create Posts </b> 
 
-* <i> Description </i> : User can create post on this web application to share with other people or just set to private which other people will not be able to access it. Posts can be in multiple formats including image and text entry.  
+* <i> Description </i> : User can create post by uploading image and add description to the post, then post it to shore with other users.
 
-* <i> Dependencies </i>: N/A
+* <i> Dependencies </i>: F2
 
 
 <p><b> ID: FR6 </b></p>
 <b> Timestamp </b> 
 
-* <i> Description </i>: Each post uploaded on the web application will have unique time stamp that record the time and date each post is uploaded. User will be able to sort the posts by timestamp (Newest to Oldest / Oldest to Newest) 
+* <i> Description </i>: Each uploaded post will have unique time stamp that record the time and date each post is uploaded. User will be able to sort the posts by timestamp (Newest to Oldest / Oldest to Newest) 
 
 * <i> Dependencies</i>: FR5
 
@@ -290,7 +292,8 @@ The database will be made with Firebase that contains image, text entry. In addi
 
 * <i> Description </i>: User can edit the posts after they created one. There are multiple functions for edit posts including modifying the title, or description, or tags of the posts. Or even deleting the post. 
 
-* <i>Dependencies</i>: FR5
+* <i>Dependencies</i>: F2
+
 
  <p><b> ID: FR8 </b></p>
 <b> Tags </b> 
@@ -303,16 +306,18 @@ The database will be made with Firebase that contains image, text entry. In addi
 <p><b> ID: FR9 </b></p>
 <b> Comments  </b> 
 
-* <i> Description </i>: User can comment on posts of other users. Comment will be displayed to the public. 
+* <i> Description </i>: User can comment on posts of other users. The comments along with the timestamp of the comment will be stored in database. The comment and the username of the user that post the comment along with the timestamp will be retrieved from the database and displayed to the public. 
 
 * <i> Dependencies </i>: FR5
+
 
 <p><b> ID: FR10 </b></p>
 <b> Like Counter  </b> 
 
-* <i> Description </i>: Each post has a like counter that count the number of likes each post have. Total number of likes will be displayed publicly on the web application.  
+* <i> Description </i>: Each post has a like counter that count the number of likes each post have. Whenever user like or unlike the post, the count will store in the database. Total number of likes will be retrieved from the database and displayed publicly on the post.  
 
-* <i> Dependencies </i>: FR5
+* <i> Dependencies </i>: FR2
+
 
 <i> <b> 3.3 Non-Functional Requirements </b> </i>
 
@@ -323,19 +328,22 @@ The database will be made with Firebase that contains image, text entry. In addi
 
 * <i> Rationale </i>: The size of windows would be resized, so responsiveness of the web page should be carefully designed to show all necessary functions and information of the web page regardless of the size of windows. 
 
+
 <p><b> ID: NFR2 </b></p> 
 <b> Account Security </b> 
 
-* <i> Description </i>: Passwords and accounts must be validated through Google API, the format of emails should also be checked and verified
+* <i> Description </i>: Passwords and accounts must be validated through the database, the format of emails should also be checked and verified.
 
 * <i> Rationale </i>: If the security check is not valid, functions of the web application cannot be accessed 
 
-<p><b> ID: NFR 3 </b></p> 
+
+<p><b> ID: NFR3 </b></p> 
 <b> Network/Database connectivity </b> 
 
 * <i> Description </i>: Creating a pipeline/route that connects the UI to the database.
 
-* <i> Rationale </i>:  If there is no efficient connection between the two there is no way to store user data as well as be able to process the backend code from the UI.
+* <i> Rationale </i>: If there is no efficient connection between the two there is no way to store user data as well as be able to process the backend code from the UI.
+
 
 <hr> <h2> <strong> 4. Diagrams </strong> </h2>
 
@@ -350,5 +358,5 @@ The database will be made with Firebase that contains image, text entry. In addi
 
 <p> Use Case diagram </p> 
 
-![](https://cdn.discordapp.com/attachments/940777797444595803/972168465462984744/Use_Case_Diagram.png)
+![](https://media.discordapp.net/attachments/940777797444595803/972690732299190352/unknown.png?width=711&height=677)
 </p>
