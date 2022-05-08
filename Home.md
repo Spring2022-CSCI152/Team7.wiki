@@ -18,7 +18,7 @@ This web application is for anyone to share their memories through different typ
 <i> <b> 1.4 Story Cards </b> </i>
 <p> <b> <i> [Story Card 1] </i> - Account Registration </b> </p>
 <p> <i> Description </i> - User creates account either with email and password or can create one with a google account with google authentication through a login form. </p> 
-<p> <i> Test Cases: </i> </p> 
+<p> <i> Test Cases: Mock Tests cases for user Auth </i> </p> 
 <p> 1. Unique ID for each user </p>
 <p> 2. Valid Password </p>
 <p> 3. Valid Email  
@@ -63,7 +63,7 @@ This web application is for anyone to share their memories through different typ
 <br> </br>
 <p> <b> <i> [Story Card 5] </i> - Comments </b> </p>
 <p> <i> Description </i> - Users able to leave comments on the posts. After users post their comments, they can edit the comments </p> 
-<p> <i> Test Cases: </i> </p> 
+<p> <i> Test Cases: Widget Tests </i> </p> 
 <p> 1. Post comments </p>
 <p> 2. Display username in each comment </p>
 <p> 3. Edit the comment </p> 
@@ -72,7 +72,7 @@ This web application is for anyone to share their memories through different typ
 <br> </br>
 <p> <b> <i> [Story Card 6] </i> - Login / Google Authentication </b> </p>
 <p> <i> Description </i> - Users have a choice of logging into an account using their own email address and password or by using Google authentication. </p> 
-<p> <i> Test Cases: </i> </p> 
+<p> <i> Test Cases: Mock Test for Google Auth </i> </p> 
 <p> 1. Correctness of email format </p>
 <p> 2. Checking the existence of account </p>
 <p> 3. Using the correct password for each distinct email account </p> 
@@ -89,7 +89,7 @@ This web application is for anyone to share their memories through different typ
 <br> </br>
 <p> <b> <i> [Story Card 8] </i> - Like mechanism </b> </p>
 <p> <i> Description </i> - Users will be able to like posts and the counter of these likes will be stored dynamically </p> 
-<p> <i> Test Cases: </i> </p> 
+<p> <i> Test Cases: Widget Test </i> </p> 
 <p> 1. Like counter = 0 for new posts </p>
 <p> 2. Counter increases by one with each click </p>
 <p> 3. Only users with an account can like posts </p> 
