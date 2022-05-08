@@ -274,7 +274,7 @@ The database will be made with Firebase that contains image, text entry. In addi
 <p><b> ID: FR5 </b></p>
 <b> Create Posts </b> 
 
-* <i> Description </i> : User can create post by uploading image and add description to the post, then post it to shore with other users.
+* <i> Description </i> : User can create post by uploading image and add description to the post, then post it to share with other users.
 
 * <i> Dependencies </i>: FR2
 
