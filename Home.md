@@ -113,6 +113,11 @@ This web application is for anyone to share their memories through different typ
 <br> </br>
 <p> 
 
+<p> <b> <i> [Story Card 11] </i> - Integration testing </b> </p>
+<p> <i> Description </i> - Use Integration testing to make sure login and like comment features work as intended </p>  
+<p> <i> Notes: </i>  </p>  
+<br> </br>
+
 
 <hr> <h2> <strong> 2. Description </strong> </h2>
 
