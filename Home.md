@@ -308,7 +308,7 @@ The database will be made with Firebase that contains image, text entry. In addi
 
 * <i> Description </i>: User can comment on posts of other users. The comments along with the timestamp of the comment will be stored in database. The comment and the username of the user that post the comment along with the timestamp will be retrieved from the database and displayed to the public. 
 
-* <i> Dependencies </i>: FR5
+* <i> Dependencies </i>: FR2
 
 
 <p><b> ID: FR10 </b></p>
