@@ -350,7 +350,7 @@ The database will be made with Firebase that contains image, text entry. In addi
 <p> 
 <p>Class diagram</p>
  
-![](https://media.discordapp.net/attachments/940777797444595803/971886002186616883/Class_Diagram.png?width=1021&height=663)
+![](https://media.discordapp.net/attachments/940777797444595803/972707718408306729/unknown.png)
 
 <p>Sequence diagram</p> 
 
