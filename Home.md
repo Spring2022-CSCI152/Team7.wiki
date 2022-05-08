@@ -123,12 +123,12 @@ There will be two main components that build Mepo. The client is the software th
 
 <i> <b> 2.2 The Client </b> </i>  
 <p>
-Client in this project will be the web application itself that communicates with the database. User will be allowed to upload pictures or text entry when they create a post. Each post will be categorized into albums. The client can update the information of the post including title, description, or tags by clicking Edit Post button.
+Client in this project will be the application itself that communicates with the database. User will be allowed to upload pictures or text entry when they create a post. Each post will be categorized into albums. The client can update the information of the post including title, description, or tags by clicking Edit Post button.
 </p>
 
 <i> <b>  2.3 The Database </b> </i>  
 <p>
-The database will be made with MongoDB that contains image, text entry. In addition, basic user info will also be stored in the database to display it on the User Interface. Editing post or profile info will update the information on database. 
+The database will be made with Firebase that contains image, text entry. In addition, basic user info will also be stored in the database to display it on the User Interface. Editing post or profile info will update the information on database. 
 </p>
 
 <hr> <h2> <strong> 3. Requirements </strong> </h2>
